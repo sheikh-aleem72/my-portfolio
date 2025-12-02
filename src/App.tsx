@@ -1,6 +1,7 @@
 import { useRef } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
+import ThemeButton from "./components/molecules/ThemeButton/ThemeButton";
 
 // Register the useGSAP plugin (optional but recommended best practice)
 gsap.registerPlugin(useGSAP);
@@ -42,6 +43,7 @@ function App() {
       >
         {/* Box Content */}
       </div>
+      <ThemeButton />
     </main>
   );
 }
