@@ -1,6 +1,6 @@
-import { useRef } from 'react';
-import gsap from 'gsap';
-import { useGSAP } from '@gsap/react';
+import { useRef } from "react";
+import gsap from "gsap";
+import { useGSAP } from "@gsap/react";
 
 // Register the useGSAP plugin (optional but recommended best practice)
 gsap.registerPlugin(useGSAP);
@@ -18,26 +18,26 @@ function App() {
         x: 300,
         rotation: 360,
         duration: 2,
-        ease: 'power2.inOut',
+        ease: "power2.inOut",
         repeat: -1, // Infinite loop
         yoyo: true, // Reverse animation
       });
     },
-    { scope: container } // Scope ensures selectors only affect this component
+    { scope: container }, // Scope ensures selectors only affect this component
   );
 
   return (
     // 3. Tailwind classes for layout and styling
-    <main 
-      ref={container} 
+    <main
+      ref={container}
       className="flex min-h-screen flex-col items-center justify-center bg-slate-900"
     >
       <h1 className="mb-10 text-3xl font-bold text-white">
         GSAP + Tailwind + React
       </h1>
-      
-      <div 
-        ref={boxRef} 
+
+      <div
+        ref={boxRef}
         className="h-24 w-24 rounded-xl bg-blue-500 shadow-lg shadow-blue-500/50"
       >
         {/* Box Content */}
